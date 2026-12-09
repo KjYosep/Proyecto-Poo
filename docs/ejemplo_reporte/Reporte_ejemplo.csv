@@ -1,0 +1,52 @@
+﻿Reporte del sistema de alumbrado publico - Bolivar,
+Autores,Karol Josep Garcia Martinez - 6902510012 | Jose Monterrosa - 6902510006
+Generado,2026-12-06 04:23
+Municipios,"Córdoba, Zambrano, Arenal, Cantagallo, Morales, San Pablo, Santa Rosa del Sur, Simití, Norosí"
+Periodo,2015 - 2025
+Alcance,Total Facturado de la clase de uso: Oficial + Otros (aproximación; no es el gasto total del alumbrado público)
+Fuente,"SUI - Consolidado Energia por Empresa, Departamento y Municipio (ver datos/depurado/fuente.csv)"
+
+VALORES POR MUNICIPIO Y ANIO
+Municipio,2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+Córdoba,402576622,498237074,587884398,561695456,456965517,678218722,462128523,815803033,1003384967,415397424,143513239
+Zambrano,349554892,372876271,449452290,329115612,349830271,430858175,356011584,426957455,421654653,486978807,125354867
+Arenal,91203334,122167842,117603224,125024236,139801745,148950003,162089603,264964254,399176911,306747938,124649023
+Cantagallo,734330557,868906072,773106070,821188129,674383937,521582186,484521399,626307581,828197996,883477226,817963249
+Morales,430503132,507514783,535149284,526392732,656226795,660187248,719386471,822365619,1118871579,1233532565,1420073063
+San Pablo,491645656,815230838,897262328,986865193,1058532733,1036610918,1168611854,1536821468,1746779651,1978453563,1898352577
+Santa Rosa del Sur,995246808,867767293,776483671,907157281,948869570,1077418539,1118463030,1559056203,2018841451,1577309704,570123943
+Simití,396141567,588212895,493525807,645531945,756264297,929799197,846023852,1162116084,1641136333,1184129738,437570306
+Norosí,Sin registro,ND,ND,ND,234743,341549,14931569,19003071,23059748,24784881,11212748
+
+INDICADORES
+Municipio,Variacion acumulada %,Variacion desde primer dato,Promedio anual,Vigencias usadas
+Córdoba,-64.35,Variación 2015-2025 (desde el primer año con dato) = -64.35,547800452,11
+Zambrano,-64.14,Variación 2015-2025 (desde el primer año con dato) = -64.14,372604080,11
+Arenal,36.67,Variación 2015-2025 (desde el primer año con dato) = 36.67,182034374,11
+Cantagallo,11.39,Variación 2015-2025 (desde el primer año con dato) = 11.39,730360400,11
+Morales,229.86,Variación 2015-2025 (desde el primer año con dato) = 229.86,784563934,11
+San Pablo,286.12,Variación 2015-2025 (desde el primer año con dato) = 286.12,1237742434,11
+Santa Rosa del Sur,-42.72,Variación 2015-2025 (desde el primer año con dato) = -42.72,1128794318,11
+Simití,10.46,Variación 2015-2025 (desde el primer año con dato) = 10.46,825495638,11
+Norosí,No calculable: el año 2015 es 'sin registro en la fuente',Variación 2019-2025 (desde el primer año con dato) = 4676.60,13366901,7
+
+ADVERTENCIAS
+La clase de uso seleccionada es una aproximacion: el SUI usado no trae una columna de alumbrado publico.
+"Unidades inferidas: Total Facturado en COP y Consumo en kWh (no declaradas por la fuente). Valores nominales, sin ajuste por inflacion."
+Un valor municipal es la suma de las empresas con dato; ND y 'sin registro' NO se tratan como cero.
+Norosí 2015: sin registro en la fuente
+Norosí 2016: ND para la clase seleccionada
+Norosí 2017: ND para la clase seleccionada
+Norosí 2018: ND para la clase seleccionada
+"Alerta de atipico: Córdoba 2016, precio implicito 556 COP/kWh vs mediana 442 (4.2 desviaciones). No se corrigio."
+"Alerta de atipico: Córdoba 2017, precio implicito 645 COP/kWh vs mediana 444 (5.8 desviaciones). No se corrigio."
+"Alerta de atipico: Córdoba 2018, precio implicito 609 COP/kWh vs mediana 462 (18.4 desviaciones). No se corrigio."
+"Alerta de atipico: Morales 2018, precio implicito 495 COP/kWh vs mediana 462 (4.2 desviaciones). No se corrigio."
+"Alerta de atipico: Córdoba 2020, precio implicito 748 COP/kWh vs mediana 534 (5.9 desviaciones). No se corrigio."
+"Alerta de atipico: Zambrano 2020, precio implicito 683 COP/kWh vs mediana 534 (4.1 desviaciones). No se corrigio."
+"Alerta de atipico: Morales 2021, precio implicito 576 COP/kWh vs mediana 545 (3.7 desviaciones). No se corrigio."
+"Alerta de atipico: Simití 2021, precio implicito 511 COP/kWh vs mediana 545 (4.3 desviaciones). No se corrigio."
+"Alerta de atipico: Córdoba 2022, precio implicito 917 COP/kWh vs mediana 666 (8.3 desviaciones). No se corrigio."
+"Alerta de atipico: Córdoba 2023, precio implicito 1245 COP/kWh vs mediana 796 (11.3 desviaciones). No se corrigio."
+"Alerta de atipico: Zambrano 2024, precio implicito 1391 COP/kWh vs mediana 922 (6.6 desviaciones). No se corrigio."
+"Alerta de atipico: Norosí 2025, precio implicito 971 COP/kWh vs mediana 857 (4.2 desviaciones). No se corrigio."
