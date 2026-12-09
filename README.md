@@ -14,7 +14,7 @@ Aplicación de escritorio en **Java 8+ (Swing + JFreeChart)** que analiza la ene
 
 **Pruebas automáticas (50):** `pruebas.bat` / `./pruebas.sh`.
 
-**Opción C – NetBeans** (el profe lo pidió en NetBeans):
+**Opción C – NetBeans**:
 1. *File → New Project → Java with Ant → Java Application*. Nombre: `Proyecto_Final_POO`. Desmarca *Create Main Class*.
 2. Cierra NetBeans un momento o usa el explorador: copia la carpeta `src/alumbrado` dentro de la carpeta `src` del proyecto nuevo, y copia también las carpetas `datos` y `lib` a la raíz del proyecto.
 3. Clic derecho en *Libraries → Add JAR/Folder* y agrega `lib/jfreechart-1.0.19.jar` y `lib/jcommon-1.0.23.jar`.
